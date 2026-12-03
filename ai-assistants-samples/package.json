@@ -10,6 +10,6 @@
     "exa-js": "^1.0.12",
     "jsonwebtoken": "^9.0.2",
     "langchain": "^0.1.21",
-    "twilio": "^3.56"
+    "twilio": "^4.0.0"
   }
 }
